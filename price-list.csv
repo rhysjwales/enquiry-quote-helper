@@ -1,0 +1,10 @@
+code,description,unit,unit_price_gbp,keywords
+CHP-001,Boiler service,job,95.00,boiler service|service my boiler|servicing
+CHP-002,Boiler replacement (supply and fit),job,2400.00,boiler replacement|replace my boiler|new boiler|replacement boiler
+CHP-003,Radiator supply and fit,radiator,180.00,radiator|radiators
+CHP-004,Power flush of central heating system,job,450.00,power flush|powerflush
+CHP-005,Replace thermostatic radiator valve,valve,45.00,thermostatic valve|trv|trvs
+CHP-006,Fix leaking tap,tap,70.00,leaking tap|dripping tap|tap leak
+CHP-007,Unblock drain,job,110.00,blocked drain|unblock|drain blocked
+CHP-008,Gas safety certificate (CP12),certificate,80.00,gas safety|cp12|landlord certificate
+CHP-009,Emergency call-out (first hour),visit,90.00,emergency|call-out|call out|callout

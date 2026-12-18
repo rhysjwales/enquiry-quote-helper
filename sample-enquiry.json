@@ -1,0 +1,11 @@
+{
+  "id": "ENQ-1001",
+  "received": "2026-11-16T09:42:00",
+  "channel": "website contact form",
+  "customer": {
+    "name": "Rhian Evans",
+    "email": "rhian.evans@example.com",
+    "location": "Porthcawl"
+  },
+  "message": "Hi, our boiler is about 15 years old and keeps losing pressure. We'd like a quote to replace my boiler. We also want two new radiators in the bedrooms, and could you do a power flush at the same time? We're in Porthcawl. Thanks, Rhian"
+}

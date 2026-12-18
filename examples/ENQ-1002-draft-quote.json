@@ -1,0 +1,31 @@
+{
+  "enquiryId": "ENQ-1002",
+  "customer": {
+    "name": "Gethin Morgan",
+    "email": "gethin.morgan@example.co.uk",
+    "location": "Bridgend"
+  },
+  "mode": "offline demo (dry run)",
+  "lines": [
+    {
+      "code": "CHP-006",
+      "description": "Fix leaking tap",
+      "unit": "tap",
+      "quantity": 1,
+      "unitPrice": 70,
+      "lineTotal": 70
+    },
+    {
+      "code": "CHP-008",
+      "description": "Gas safety certificate (CP12)",
+      "unit": "certificate",
+      "quantity": 1,
+      "unitPrice": 80,
+      "lineTotal": 80
+    }
+  ],
+  "subtotal": 150,
+  "vatRate": 0.2,
+  "vat": 30,
+  "total": 180
+}

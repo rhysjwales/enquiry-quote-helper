@@ -1,0 +1,17 @@
+DRAFT QUOTE (for review, not sent)
+Cambrian Heating & Plumbing
+Customer: Rhian Evans
+Location: Porthcawl
+Reference: ENQ-1001
+
+Code    Description                                     Qty    Unit price    Line total
+------  --------------------------------------------  -----  ------------  ------------
+CHP-002  Boiler replacement (supply and fit)               1     £2,400.00     £2,400.00
+CHP-003  Radiator supply and fit                           2       £180.00       £360.00
+CHP-004  Power flush of central heating system             1       £450.00       £450.00
+
+                                                                 Subtotal     £3,210.00
+                                                                  VAT 20%       £642.00
+                                                                    Total     £3,852.00
+
+This quote is valid for 30 days.

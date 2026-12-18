@@ -1,0 +1,39 @@
+{
+  "enquiryId": "ENQ-1001",
+  "customer": {
+    "name": "Rhian Evans",
+    "email": "rhian.evans@example.com",
+    "location": "Porthcawl"
+  },
+  "mode": "offline demo (dry run)",
+  "lines": [
+    {
+      "code": "CHP-002",
+      "description": "Boiler replacement (supply and fit)",
+      "unit": "job",
+      "quantity": 1,
+      "unitPrice": 2400,
+      "lineTotal": 2400
+    },
+    {
+      "code": "CHP-003",
+      "description": "Radiator supply and fit",
+      "unit": "radiator",
+      "quantity": 2,
+      "unitPrice": 180,
+      "lineTotal": 360
+    },
+    {
+      "code": "CHP-004",
+      "description": "Power flush of central heating system",
+      "unit": "job",
+      "quantity": 1,
+      "unitPrice": 450,
+      "lineTotal": 450
+    }
+  ],
+  "subtotal": 3210,
+  "vatRate": 0.2,
+  "vat": 642,
+  "total": 3852
+}

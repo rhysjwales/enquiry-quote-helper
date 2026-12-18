@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Generated drafts (sample drafts are kept in examples/)
+output/
+
+# Environment files (never commit real API keys)
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "id": "ENQ-1002",
+  "received": "2026-11-17T14:05:00",
+  "channel": "email",
+  "customer": {
+    "name": "Gethin Morgan",
+    "email": "gethin.morgan@example.co.uk",
+    "location": "Bridgend"
+  },
+  "message": "Hello, I'm a landlord and need a gas safety certificate for a rental property. There is also a dripping tap in the kitchen. Could you let me know the cost?"
+}

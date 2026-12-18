@@ -1,0 +1,16 @@
+DRAFT QUOTE (for review, not sent)
+Cambrian Heating & Plumbing
+Customer: Gethin Morgan
+Location: Bridgend
+Reference: ENQ-1002
+
+Code    Description                                     Qty    Unit price    Line total
+------  --------------------------------------------  -----  ------------  ------------
+CHP-006  Fix leaking tap                                   1        £70.00        £70.00
+CHP-008  Gas safety certificate (CP12)                     1        £80.00        £80.00
+
+                                                                 Subtotal       £150.00
+                                                                  VAT 20%        £30.00
+                                                                    Total       £180.00
+
+This quote is valid for 30 days.
