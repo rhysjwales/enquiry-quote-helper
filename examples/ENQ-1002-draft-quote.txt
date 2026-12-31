@@ -1,7 +1,7 @@
 DRAFT QUOTE (for review, not sent)
 Cambrian Heating & Plumbing
 Customer: Gethin Morgan
-Location: Bridgend
+Location: Barry
 Reference: ENQ-1002
 
 Code    Description                                     Qty    Unit price    Line total
